@@ -10,31 +10,46 @@ A public website, admin console and certificate studio for a training institute,
 
 ## Screenshots (local build, demo data)
 
+Every screen has a light theme (shown first) and a dark theme (shown second). Visitors switch with a toggle.
+
 ### Public site
 
-| Certificate verification | Course catalog |
-|---|---|
-| ![Verification result](docs/screenshots/public/certificate-verification.jpg) | ![Course catalog](docs/screenshots/public/course-catalog.jpg) |
-| Four-field check plus QR scan. Only safe fields come back. | Dark theme by default, light theme on a toggle. |
+**Certificate verification** shows four fields plus QR scan, and only safe fields come back.
 
-| Alumni wall | Admissions portal |
+| Light | Dark |
 |---|---|
-| ![Alumni wall](docs/screenshots/public/alumni-wall.jpg) | ![Admissions](docs/screenshots/public/admissions-portal.jpg) |
-| Cards managed from the admin console, updated live. | Inquiry form feeding the admin Leads tab. |
+| ![Verification light](docs/screenshots/public/certificate-verification.jpg) | ![Verification dark](docs/screenshots/public/certificate-verification-dark.jpg) |
+
+**Course catalog** and **alumni wall** (cards managed from the admin console, updated live).
+
+| Light | Dark |
+|---|---|
+| ![Courses light](docs/screenshots/public/course-catalog.jpg) | ![Courses dark](docs/screenshots/public/course-catalog-dark.jpg) |
+| ![Alumni light](docs/screenshots/public/alumni-wall.jpg) | ![Alumni dark](docs/screenshots/public/alumni-wall-dark.jpg) |
+
+**Admissions portal**: an inquiry form that feeds the admin Leads tab.
+
+| Light | Dark |
+|---|---|
+| ![Admissions light](docs/screenshots/public/admissions-portal.jpg) | ![Admissions dark](docs/screenshots/public/admissions-portal-dark.jpg) |
 
 ### Admin console
 
-| Dashboard | Certificate studio |
-|---|---|
-| ![Dashboard](docs/screenshots/admin/dashboard.jpg) | ![Certificate studio](docs/screenshots/admin/certificate-studio.jpg) |
-| Live counts and two Chart.js charts. | Click-to-edit canvas preview, QR code, high-resolution PDF export. |
+**Dashboard** with live counts and two Chart.js charts, and the **certificate studio** with a click-to-edit canvas, QR code and high-resolution PDF export.
 
-| Students | Certificates |
+| Light | Dark |
 |---|---|
-| ![Students](docs/screenshots/admin/students.jpg) | ![Certificates](docs/screenshots/admin/certificates.jpg) |
-| Search, filters, manual entry and CSV import. | Issue, edit, revoke and restore. |
+| ![Dashboard light](docs/screenshots/admin/dashboard.jpg) | ![Dashboard dark](docs/screenshots/admin/dashboard-dark.jpg) |
+| ![Studio light](docs/screenshots/admin/certificate-studio.jpg) | ![Studio dark](docs/screenshots/admin/certificate-studio-dark.jpg) |
 
-More: [courses and batches](docs/screenshots/admin/courses-and-batches.jpg), [inquiry leads](docs/screenshots/admin/inquiry-leads.jpg), [alumni directory](docs/screenshots/admin/alumni-directory.jpg), [light theme](docs/screenshots/admin/dashboard-light-theme.jpg), [mobile verification](docs/screenshots/mobile/verification.jpg), [mobile menu](docs/screenshots/mobile/navigation-drawer.jpg).
+**Students** (search, filters, manual entry, CSV import) and **certificates** (issue, edit, revoke, restore).
+
+| Light | Dark |
+|---|---|
+| ![Students light](docs/screenshots/admin/students.jpg) | ![Students dark](docs/screenshots/admin/students-dark.jpg) |
+| ![Certificates light](docs/screenshots/admin/certificates.jpg) | ![Certificates dark](docs/screenshots/admin/certificates-dark.jpg) |
+
+More: courses and batches ([light](docs/screenshots/admin/courses-and-batches.jpg), [dark](docs/screenshots/admin/courses-and-batches-dark.jpg)), inquiry leads ([light](docs/screenshots/admin/inquiry-leads.jpg), [dark](docs/screenshots/admin/inquiry-leads-dark.jpg)), alumni directory ([light](docs/screenshots/admin/alumni-directory.jpg), [dark](docs/screenshots/admin/alumni-directory-dark.jpg)), mobile verification ([light](docs/screenshots/mobile/verification.jpg), [dark](docs/screenshots/mobile/verification-dark.jpg)), mobile menu ([light](docs/screenshots/mobile/navigation-drawer.jpg), [dark](docs/screenshots/mobile/navigation-drawer-dark.jpg)).
 
 ## What it does
 
